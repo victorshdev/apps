@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "updated_at": "2026-11-16",
+  "templates": [
+    {
+      "id": "new_year_goals",
+      "min_app_version": "1.4.3",
+      "show_from": "12-26",
+      "show_until": "01-31",
+      "pin": true,
+      "icon": "target",
+      "title": {
+        "en": "New Year Goals",
+        "ru": "Цели на Новый год",
+        "uk": "Цілі на Новий рік",
+        "de": "Neujahrsvorsätze",
+        "fr": "Objectifs du Nouvel An",
+        "es": "Metas de Año Nuevo",
+        "pl": "Postanowienia noworoczne",
+        "ja": "新年の目標"
+      },
+      "options": {
+        "en": [
+          "Read 12 books",
+          "Learn a new language",
+          "Run a 5K",
+          "Save money every month",
+          "Travel somewhere new",
+          "Drink more water",
+          "Sleep 8 hours",
+          "Call family every week"
+        ],
+        "ru": [
+          "Прочитать 12 книг",
+          "Выучить новый язык",
+          "Пробежать 5 км",
+          "Откладывать деньги каждый месяц",
+          "Съездить в новое место",
+          "Пить больше воды",
+          "Спать 8 часов",
+          "Звонить родным каждую неделю"
+        ],
+        "uk": [
+          "Прочитати 12 книжок",
+          "Вивчити нову мову",
+          "Пробігти 5 км",
+          "Відкладати гроші щомісяця",
+          "Поїхати в нове місце",
+          "Пити більше води",
+          "Спати 8 годин",
+          "Дзвонити рідним щотижня"
+        ],
+        "de": [
+          "12 Bücher lesen",
+          "Eine neue Sprache lernen",
+          "5 km laufen",
+          "Jeden Monat Geld sparen",
+          "Einen neuen Ort bereisen",
+          "Mehr Wasser trinken",
+          "8 Stunden schlafen",
+          "Jede Woche die Familie anrufen"
+        ],
+        "fr": [
+          "Lire 12 livres",
+          "Apprendre une nouvelle langue",
+          "Courir 5 km",
+          "Épargner chaque mois",
+          "Découvrir un nouvel endroit",
+          "Boire plus d'eau",
+          "Dormir 8 heures",
+          "Appeler la famille chaque semaine"
+        ],
+        "es": [
+          "Leer 12 libros",
+          "Aprender un idioma nuevo",
+          "Correr 5 km",
+          "Ahorrar cada mes",
+          "Viajar a un lugar nuevo",
+          "Beber más agua",
+          "Dormir 8 horas",
+          "Llamar a la familia cada semana"
+        ],
+        "pl": [
+          "Przeczytać 12 książek",
+          "Nauczyć się nowego języka",
+          "Przebiec 5 km",
+          "Oszczędzać co miesiąc",
+          "Pojechać w nowe miejsce",
+          "Pić więcej wody",
+          "Spać 8 godzin",
+          "Dzwonić do rodziny co tydzień"
+        ],
+        "ja": [
+          "本を12冊読む",
+          "新しい言語を学ぶ",
+          "5キロ走る",
+          "毎月貯金する",
+          "新しい場所へ旅行する",
+          "水をもっと飲む",
+          "8時間寝る",
+          "毎週家族に電話する"
+        ]
+      }
+    },
+    {
+      "id": "january_weekend",
+      "min_app_version": "1.4.3",
+      "show_from": "12-26",
+      "show_until": "01-31",
+      "pin": true,
+      "icon": "snowflake",
+      "title": {
+        "en": "January Weekend Ideas",
+        "ru": "Идеи на январские выходные",
+        "uk": "Ідеї на січневі вихідні",
+        "de": "Ideen fürs Januar-Wochenende",
+        "fr": "Idées pour un week-end de janvier",
+        "es": "Ideas para un finde de enero",
+        "pl": "Pomysły na styczniowy weekend",
+        "ja": "1月の週末アイデア"
+      },
+      "options": {
+        "en": [
+          "Ice skating",
+          "Movie marathon",
+          "Board game night",
+          "Winter walk in the park",
+          "Cook something new",
+          "Visit a museum",
+          "Spa day at home",
+          "Build a snowman"
+        ],
+        "ru": [
+          "Покататься на коньках",
+          "Киномарафон",
+          "Вечер настолок",
+          "Зимняя прогулка в парке",
+          "Приготовить что-то новое",
+          "Сходить в музей",
+          "Домашний спа-день",
+          "Слепить снеговика"
+        ],
+        "uk": [
+          "Покататися на ковзанах",
+          "Кіномарафон",
+          "Вечір настільних ігор",
+          "Зимова прогулянка в парку",
+          "Приготувати щось нове",
+          "Сходити в музей",
+          "Домашній спа-день",
+          "Зліпити сніговика"
+        ],
+        "de": [
+          "Schlittschuhlaufen",
+          "Filmmarathon",
+          "Spieleabend",
+          "Winterspaziergang im Park",
+          "Etwas Neues kochen",
+          "Ins Museum gehen",
+          "Wellnesstag zu Hause",
+          "Einen Schneemann bauen"
+        ],
+        "fr": [
+          "Patin à glace",
+          "Marathon de films",
+          "Soirée jeux de société",
+          "Balade d'hiver au parc",
+          "Cuisiner un nouveau plat",
+          "Visiter un musée",
+          "Journée spa à la maison",
+          "Faire un bonhomme de neige"
+        ],
+        "es": [
+          "Patinar sobre hielo",
+          "Maratón de pelis",
+          "Noche de juegos de mesa",
+          "Paseo invernal por el parque",
+          "Cocinar algo nuevo",
+          "Visitar un museo",
+          "Día de spa en casa",
+          "Hacer un muñeco de nieve"
+        ],
+        "pl": [
+          "Łyżwy",
+          "Maraton filmowy",
+          "Wieczór planszówek",
+          "Zimowy spacer po parku",
+          "Ugotować coś nowego",
+          "Wyjście do muzeum",
+          "Domowe spa",
+          "Ulepić bałwana"
+        ],
+        "ja": [
+          "アイススケート",
+          "映画マラソン",
+          "ボードゲームの夜",
+          "冬の公園を散歩",
+          "新しい料理に挑戦",
+          "美術館へ行く",
+          "おうちスパの日",
+          "雪だるまを作る"
+        ]
+      }
+    }
+  ]
+}
